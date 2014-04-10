@@ -1,7 +1,7 @@
-# GWT
+## Important note !
 GssResource works only with GWT 2.6.
 
-# Maven
+## Maven
 just include these blocks in your pom.xml :
 ```xml
   <repositories>
@@ -29,7 +29,7 @@ just include these blocks in your pom.xml :
 ```
 For the time being, we are using a temporary repository to deploy the snapshot but we'll deploy on sonatype asap.
 
-# Manual installation
+## Manual installation
 Download the following jar files and put them in your compilation classpath :
 * [gssresource.jar](http://gwtquery-plugins.googlecode.com/svn/mavenrepo/com/google/gwt/gssresource/1.0-SNAPSHOT/gssresource-1.0-20140410.144035-7.jar)
 * [closure-stylesheet.jar](http://gwtquery-plugins.googlecode.com/svn/mavenrepo/com/google/closure-stylesheets/closure-stylesheets/v20140407/closure-stylesheets-v20140407.jar)
