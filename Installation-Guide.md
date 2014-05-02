@@ -6,6 +6,7 @@ There is not an official release yet, but you can start to use GssResource by us
 just include these blocks in your pom.xml :
 ```xml
   <repositories>
+     <!-- ... -->
      <repository>
         <id>sonatype.snapshots</id>
         <name>Sonatype snapshot repository</name>
