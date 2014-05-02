@@ -3,8 +3,19 @@ GssResource works only with GWT 2.6.
 
 ## Maven
 There is not an official release yet, but you can start to use GssResource by using the latest snapshot :
-just include this dependency in your pom.xml :
+just include these blocks in your pom.xml :
 ```xml
+  <repositories>
+     <repository>
+        <id>sonatype.snapshots</id>
+        <name>Sonatype snapshot repository</name>
+        <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+        <snapshots>
+           <enabled>true</enabled>
+        </snapshots>
+     </repository>
+  </repositories>
+
   <dependencies>
      <!-- ... -->
      <dependency>
