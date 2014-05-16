@@ -32,5 +32,5 @@ just include these blocks in your pom.xml :
 ## Manual installation
 Download the following jar files and put them in your compilation classpath :
 * [The latests snapshot of gssresource.jar](https://oss.sonatype.org/content/repositories/snapshots/com/github/jdramaix/gssresource/1.0-SNAPSHOT/)
-* [closure-stylesheet.jar](http://gwtquery-plugins.googlecode.com/svn/mavenrepo/com/google/closure-stylesheets/closure-stylesheets/v20140407/closure-stylesheets-v20140407.jar)
+* [closure-stylesheet.jar](http://gwtquery-plugins.googlecode.com/svn/mavenrepo/com/google/closure-stylesheets/closure-stylesheets/v20140516/closure-stylesheets-v20140516.jar)
 * [guava 12+](http://repo1.maven.org/maven2/com/google/guava/guava/17.0/guava-17.0.jar)
