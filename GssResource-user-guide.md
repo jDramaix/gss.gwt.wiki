@@ -3,6 +3,9 @@
 # Installation
 Read the [installation guide](https://github.com/jDramaix/gss.gwt/wiki/Installation-Guide)
 
+# Migration from CssResource
+Read the [installation guide](https://github.com/jDramaix/gss.gwt/wiki/Installation-Guide)
+
 # How to use it
 Define a gss or css file
 
@@ -176,9 +179,15 @@ Notes:
    @def PADDING 0;
 }
 ```
-- The Runtime evaluation in a static context is not supported anymore.
 - The `is()` function cannot be used outside of the conditional css context. `@def IS_IE8 is("ie8")` will not work.
-
+- The Runtime evaluation in a static context is not supported anymore.
+```CSS
+/* This will not work */
+@if (com.module.Foo.staticBooleanFunction()) {
+  ... css rules ...
+}
+```
+- You cannot use constants in your conditions.
 ### Image Sprites
 You don't need to use a at-rule to define sprite in GssResource. You have to use the special `gwt-sprite` property. As before, this property will be replaced by the properties needed for building the sprite.
 
