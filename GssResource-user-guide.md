@@ -117,7 +117,7 @@ Label l = new Label("My animated label");
 l.addStyleName(style.animate());
 ```
 ## With UiBinder
-`GssResource`extends `CssResource`, so you can use it in your UiBinder template. In order to enable GssResource, you have to define the type of you `ui:style` as `com.google.gwt.resources.client.GssResource`
+`GssResource` extends `CssResource`, so you can use it in your UiBinder templates. In order to enable GssResource, you have to define the type of you `ui:style` as `com.google.gwt.resources.client.GssResource`
 
 ```xml
 <ui:UiBinder xmlns:ui='urn:ui:com.google.gwt.uibinder'>
@@ -131,7 +131,7 @@ l.addStyleName(style.animate());
 # Features
 
 ## GSS features
-GssResource support all features offered by Closure stylesheet. Please refer to the [Closure stylesheet documentation](https://code.google.com/p/closure-stylesheets/#CSS_Extensions)
+GssResource support all the features offered by Closure stylesheet. Please refer to the [Closure stylesheet documentation](https://code.google.com/p/closure-stylesheets/#CSS_Extensions)
 
 ## GssResource features
 In addition to the Closure stylesheet feature, GssResource supports also the majority of the features that was introduced in the famous CssResource.
