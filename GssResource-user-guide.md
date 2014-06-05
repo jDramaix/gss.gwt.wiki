@@ -116,7 +116,7 @@ style.ensureInjected();
 Label l = new Label("My animated label");
 l.addStyleName(style.animate());
 ```
-# With UiBinder
+## With UiBinder
 `GssResource`extends `CssResource`, so you can use it in your UiBinder template. In order to enable GssResource, you have to define the type of you `ui:style` as `com.google.gwt.resources.client.GssResource`
 
 ```xml
