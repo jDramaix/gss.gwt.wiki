@@ -225,3 +225,12 @@ To get access to the url of your resource bundled in the same `ClientBundle`. Gs
 ### RTL support
 See https://code.google.com/p/closure-stylesheets/#RTL_Flipping
 
+### External style classes
+The `@external` at-rule can be used in `CssResource` to suppress selector obfuscation while still allowing programmatic access to the selector name. This at-rule can be still used with `GssResource` with some constraints:
+- don't put a dot (`.`) in front of your style class
+- if you use the `*` suffix, in order to match multiple style classes, you have to surround the expression with quotes.
+```css
+/* Don't obfuscate muLegacyClass and all classes starting with gwt- */
+@external myLegacyClass 'gwt-*';
+```
+
