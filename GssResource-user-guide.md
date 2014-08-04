@@ -199,6 +199,7 @@ Notes:
 }
 ```
 - You cannot use constants in your conditions.
+
 ### Image Sprites
 You don't need to use a at-rule to define sprite in GssResource. You have to use the special `gwt-sprite` property. As before, this property will be replaced by the properties needed for building the sprite.
 
