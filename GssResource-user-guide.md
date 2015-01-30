@@ -160,7 +160,7 @@ In order to provide runtime support for evaluating static methods when the style
 The value function can be used as before in CssResource: http://www.gwtproject.org/doc/latest/DevGuideClientBundle.html#Value_function
 
 ### Conditional CSS
-GssResource provides `@if, `@elseif` and `@else` at-rules to create conditional CSS. These conditions often tests the value fo some deferred binding properties. In order to test these properties, GssResource provides an `is()`function. This function takes two parameters as arguments: the name of the property to test, the expected value and return false if the value of the property is different that the expected value, true otherwise. If you pass only one argument, the function supposed that you want to test the user agent.
+GssResource provides `@if, `@elseif` and `@else` at-rules to create conditional CSS. These conditions often tests the value fo some deferred binding properties. In order to test these properties, GssResource provides an `is()`function. This function takes two parameters as arguments: the name of the property to test, the expected value and return false if the value of the property is different than the expected value, true otherwise. If you pass only one argument, the function supposed that you want to test the user agent.
 
 ```css
 @if (is("ie8") || is("ie9") && !is("locale",  "en")) {
